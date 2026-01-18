@@ -162,3 +162,32 @@
   top: 0;
   left: 0;
 }
+
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(13, 242, 242, 0.4);
+}
+
+.glow-cyan:hover {
+  box-shadow: 0 0 30px rgba(13, 242, 242, 0.6);
+}
+
+.masonry-grid {
+  columns: 1;
+}
+
+@media (min-width: 768px) {
+  .masonry-grid {
+    columns: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masonry-grid {
+    columns: 3;
+  }
+}
+
+.glow-border:hover {
+  box-shadow: 0 0 15px rgba(13, 242, 242, 0.3);
+  border-color: #0df2f2;
+}

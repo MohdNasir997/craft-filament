@@ -1,43 +1,81 @@
 export interface Material {
   id: string;
-  code: string;
   name: string;
+  image: string;
+  badge: string;
+  icon: string;
   description: string;
-  precision: string;
-  color: string;
+}
+
+export interface TDSSpec {
+  property: string;
+  testMethod: string;
+  pla: string;
+  petg: string;
+  asa: string;
 }
 
 export const materials: Material[] = [
   {
-    id: 'mt-01',
-    code: 'MT-01',
-    name: 'PLA',
-    description: 'Bio-sourced, high-stiffness polymer with ultra-low warping properties.',
-    precision: 'High Precision',
-    color: 'primary'
+    id: 'pla',
+    name: 'PLA Series',
+    image: '/assets/pla_filament.png',
+    badge: 'PRECISION',
+    icon: 'precision-manufacturing',
+    description: 'Optimized for rapid prototyping with ultra-low warping and high geometric detail. Bio-based sustainability.'
   },
   {
-    id: 'mt-02',
-    code: 'MT-02',
-    name: 'PETG',
-    description: 'Mechanical durability combined with excellent chemical resistance.',
-    precision: 'Durable',
-    color: 'white/50'
+    id: 'petg',
+    name: 'PETG Series',
+    image: '/assets/petg_filament.png',
+    badge: 'DURABLE',
+    icon: 'shield',
+    description: 'Combines ease of PLA with durability of ABS. Excellent chemical resistance and high toughness.'
   },
   {
-    id: 'mt-03',
-    code: 'MT-03',
-    name: 'ABS',
-    description: 'Thermal stability for automotive and industrial engineering parts.',
-    precision: 'Heat Resistant',
-    color: 'white/50'
+    id: 'asa',
+    name: 'ASA Pro',
+    image: '/assets/ASA_filament.png',
+    badge: 'RESISTANT',
+    icon: 'sun',
+    description: 'Weather-resistant ASA for outdoor components. UV stable with high mechanical strength and thermal stability.'
+  }
+];
+
+export const tdsSpecs: TDSSpec[] = [
+  {
+    property: 'Print Temp. (°C)',
+    testMethod: 'In-house',
+    pla: '190 - 220',
+    petg: '230 - 250',
+    asa: '240 - 260'
   },
   {
-    id: 'mt-04',
-    code: 'MT-04',
-    name: 'CF-PA',
-    description: 'Micro-carbon fiber reinforced Nylon for maximum structural strength.',
-    precision: 'Carbon Core',
-    color: 'primary'
+    property: 'Bed Temp. (°C)',
+    testMethod: 'In-house',
+    pla: '25 - 60',
+    petg: '70 - 90',
+    asa: '90 - 110'
+  },
+  {
+    property: 'Tensile Strength (MPa)',
+    testMethod: 'ISO 527',
+    pla: '50 ± 2',
+    petg: '45 ± 3',
+    asa: '40 ± 2'
+  },
+  {
+    property: 'Impact Resistance (kJ/m²)',
+    testMethod: 'ISO 179',
+    pla: '3.2',
+    petg: '8.5',
+    asa: '12.0'
+  },
+  {
+    property: 'Heat Deflection (°C)',
+    testMethod: 'ISO 75 (0.45 MPa)',
+    pla: '55',
+    petg: '70',
+    asa: '98'
   }
 ];

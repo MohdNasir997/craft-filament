@@ -1,4 +1,11 @@
+import Link from "next/link";
 import { Share } from "lucide-react";
+
+const footerLinks = [
+  { label: "Materials", href: "/materials" },
+  { label: "TDS", href: "/tds" },
+  { label: "Privacy", href: "/privacy" },
+];
 
 export default function Footer() {
   return (
@@ -18,17 +25,17 @@ export default function Footer() {
           </svg>
           <h2 className="text-sm font-bold tracking-tighter uppercase italic">Craft Filament</h2>
         </div>
-        <div className="flex flex-wrap justify-center gap-6 md:gap-8 text-xs font-bold uppercase tracking-widest text-white/40">
-          <a className="hover:text-primary transition-colors" href="#">
-            Materials
-          </a>
-          <a className="hover:text-primary transition-colors" href="#">
-            TDS
-          </a>
-          <a className="hover:text-primary transition-colors" href="#">
-            Privacy
-          </a>
-        </div>
+        <nav className="flex flex-wrap justify-center gap-6 md:gap-8 text-xs font-bold uppercase tracking-widest text-white/40">
+          {footerLinks.map((link) => (
+            <Link
+              key={link.href}
+              className="hover:text-primary transition-colors"
+              href={link.href}
+            >
+              {link.label}
+            </Link>
+          ))}
+        </nav>
         <div className="flex gap-4">
           <a
             className="size-10 flex items-center justify-center rounded-full bg-surface-dark border border-border-dark text-white/50 hover:text-primary hover:border-primary/50 transition-all"
@@ -40,7 +47,7 @@ export default function Footer() {
         </div>
       </div>
       <p className="text-[10px] text-center md:text-left uppercase tracking-widest text-white/30">
-        © 2024 Craft Filament. Precision is Standard.
+        ©2026 Craft Filament. Precision is Standard.
       </p>
     </footer>
   );

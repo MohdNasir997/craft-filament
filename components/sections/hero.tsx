@@ -57,7 +57,7 @@ export default function HeroSection() {
             <div className="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent"></div>
             <div className="absolute bottom-10 left-1/2 -translate-x-1/2 text-center pointer-events-none">
               <span className="text-[10px] font-mono uppercase tracking-[0.3em] text-primary/50">
-                3D Viewport Active
+                3D Printing Active
               </span>
             </div>
           </div>

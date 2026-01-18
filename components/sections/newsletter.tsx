@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 export default function NewsletterForm() {
   return (
     <section className="py-20 md:py-24 max-w-4xl mx-auto px-6 text-center">
-      <h2 className="text-4xl md:text-6xl font-black uppercase italic tracking-tighter mb-8">
+      <h2 className="text-white text-4xl md:text-6xl font-black uppercase italic tracking-tighter mb-8">
         Ready to <span className="text-primary">Calibrate?</span>
       </h2>
       <div className="flex flex-col sm:flex-row gap-6 justify-center mb-16 md:mb-24">
@@ -38,3 +38,4 @@ export default function NewsletterForm() {
     </section>
   );
 }
+

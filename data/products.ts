@@ -100,9 +100,8 @@ export const products: Product[] = [
     reviews: 128,
     images: [
       '/assets/cf_petg.png',
-      '/assets/petg_filament.png',
       '/assets/drone_frame.png',
-      '/assets/all_cf_filaments.png'
+      '/assets/carbon_fiber_bracket.jpg'
     ],
     spoolWeights: [
       { weight: '1.0 KG', price: 45 },
