@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Craft Filament | Industrial Grade 3D Printing</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0df2f2",
+                        "eco-green": "#10b981",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0a0d0d",
+                        "surface-dark": "#162525",
+                        "border-dark": "#224949",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .carbon-pattern {
+                background-color: #0a0d0d;
+                background-image: linear-gradient(45deg, #111 25%, transparent 25%), 
+                                  linear-gradient(-45deg, #111 25%, transparent 25%), 
+                                  linear-gradient(45deg, transparent 75%, #111 75%), 
+                                  linear-gradient(-45deg, transparent 75%, #111 75%);
+                background-size: 4px 4px;
+            }
+            .neon-glow {
+                box-shadow: 0 0 40px -10px rgba(13, 242, 242, 0.4);
+            }
+            .marquee-content {
+                display: flex;
+                width: max-content;
+                animation: marquee 40s linear infinite;
+            }
+            @keyframes marquee {
+                0% { transform: translateX(0); }
+                100% { transform: translateX(-50%); }
+            }
+        }
+    </style>
+</head>
+<body class="font-display bg-background-dark text-white selection:bg-primary/30">
+<div class="relative min-h-screen flex flex-col carbon-pattern">
+<header class="sticky top-0 z-[100] w-full border-b border-white/5 bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="p-1.5 bg-primary rounded-sm">
+<svg class="size-6 text-background-dark" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-tighter uppercase italic">Craft Filament</h2>
+</div>
+<nav class="hidden lg:flex items-center gap-10">
+<a class="text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#materials">Materials</a>
+<a class="text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#specs">Technical Specs</a>
+<a class="text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#eco">Eco-Thread</a>
+<a class="text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#community">Community</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:block bg-primary text-background-dark px-6 py-2 rounded-lg font-bold text-sm tracking-wide uppercase hover:brightness-110 transition-all">Shop</button>
+<button class="lg:hidden p-2 text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="relative w-full max-w-7xl mx-auto px-6 py-16 md:py-32 grid lg:grid-cols-2 gap-12 items-center">
+<div class="flex flex-col space-y-8 z-10 text-center lg:text-left">
+<div class="flex justify-center lg:justify-start">
+<div class="flex items-center gap-2 px-3 py-1 bg-surface-dark border border-border-dark rounded-full">
+<span class="size-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-primary">Every Micron Matters</span>
+</div>
+</div>
+<div class="space-y-4">
+<h1 class="text-5xl sm:text-6xl lg:text-8xl font-black leading-[0.9] tracking-tighter uppercase italic">
+                            Precision <br/>
+<span class="text-primary drop-shadow-[0_0_15px_rgba(13,242,242,0.3)]">Re-Engineered.</span>
+</h1>
+<p class="max-w-md mx-auto lg:mx-0 text-base sm:text-lg text-white/60 leading-relaxed font-light">
+                            Industrial-grade filament for high-performance applications. Diameter consistency checked every millimeter for flawless extrusion.
+                        </p>
+</div>
+<div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-4">
+<button class="group relative flex items-center justify-center px-8 py-4 bg-primary text-background-dark font-black uppercase tracking-wider rounded-lg neon-glow transition-all hover:scale-105">
+                            Shop Collection
+                            <span class="material-symbols-outlined ml-2">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="relative flex justify-center items-center">
+<div class="absolute inset-0 bg-primary/10 blur-[150px] rounded-full opacity-50"></div>
+<div class="relative z-0 group cursor-pointer">
+<div class="absolute inset-0 border-[2px] border-dashed border-primary/30 rounded-full animate-[spin_30s_linear_infinite] group-hover:animate-[spin_10s_linear_infinite]"></div>
+<div class="relative w-[280px] sm:w-[400px] lg:w-[480px] aspect-square bg-gradient-to-br from-surface-dark to-background-dark rounded-full p-2 border border-border-dark overflow-hidden neon-glow transform transition-transform duration-700 hover:rotate-12">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-full mix-blend-screen opacity-80" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBwH_7ymNG5kN8RPOI1X0HUwdB1SaLxzoPI_9VnajKwi26thSugugtTn6lW7FB7WEJXFNnykht7jPNbKfqRKGcUSwB80KGNcR-5Y4uDV0WIaPR5KXqCW_AJqiwC1bfBBz5S5C3jwdejRycxpbMcl6l1WBN2amtfG1mCkYv6aYYHBtAe0Tl6bQBvmIUpLaT_jRMgiesq2ErsCfIfyn6eybHHzYyxKDUGqxqqCVxngxREeQutKA7smMCMxopcA8Rdz3fJX--cpFj5wio');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent"></div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-center pointer-events-none">
+<span class="text-[10px] font-mono uppercase tracking-[0.3em] text-primary/50">3D Viewport Active</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full bg-surface-dark/20 py-20 md:py-24 border-y border-white/5" id="materials">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-10 lg:mb-12 text-center lg:text-left">
+<h2 class="text-3xl sm:text-4xl font-black uppercase italic tracking-tighter">Material <span class="text-primary">Selector</span></h2>
+<p class="text-white/50 text-xs sm:text-sm mt-2 font-mono">Select polymer base for technical documentation</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+<div class="group relative p-6 sm:p-8 bg-surface-dark border border-border-dark hover:border-primary transition-all duration-300">
+<div class="absolute top-4 right-4 text-[10px] font-mono text-white/20 group-hover:text-primary">MT-01</div>
+<h3 class="text-3xl sm:text-4xl font-black mb-2 italic">PLA</h3>
+<p class="text-sm text-white/40 mb-6">Bio-sourced, high-stiffness polymer with ultra-low warping properties.</p>
+<div class="flex flex-col gap-2">
+<div class="h-1 bg-background-dark w-full"><div class="h-full bg-primary w-full"></div></div>
+<span class="text-[10px] uppercase font-bold tracking-widest text-primary">High Precision</span>
+</div>
+</div>
+<div class="group relative p-6 sm:p-8 bg-surface-dark border border-border-dark hover:border-primary transition-all duration-300">
+<div class="absolute top-4 right-4 text-[10px] font-mono text-white/20 group-hover:text-primary">MT-02</div>
+<h3 class="text-3xl sm:text-4xl font-black mb-2 italic">PETG</h3>
+<p class="text-sm text-white/40 mb-6">Mechanical durability combined with excellent chemical resistance.</p>
+<div class="flex flex-col gap-2">
+<div class="h-1 bg-background-dark w-full"><div class="h-full bg-primary w-3/4"></div></div>
+<span class="text-[10px] uppercase font-bold tracking-widest text-white/50">Durable</span>
+</div>
+</div>
+<div class="group relative p-6 sm:p-8 bg-surface-dark border border-border-dark hover:border-primary transition-all duration-300">
+<div class="absolute top-4 right-4 text-[10px] font-mono text-white/20 group-hover:text-primary">MT-03</div>
+<h3 class="text-3xl sm:text-4xl font-black mb-2 italic">ABS</h3>
+<p class="text-sm text-white/40 mb-6">Thermal stability for automotive and industrial engineering parts.</p>
+<div class="flex flex-col gap-2">
+<div class="h-1 bg-background-dark w-full"><div class="h-full bg-primary w-2/3"></div></div>
+<span class="text-[10px] uppercase font-bold tracking-widest text-white/50">Heat Resistant</span>
+</div>
+</div>
+<div class="group relative p-6 sm:p-8 bg-surface-dark border border-border-dark hover:border-primary transition-all duration-300">
+<div class="absolute top-4 right-4 text-[10px] font-mono text-white/20 group-hover:text-primary">MT-04</div>
+<h3 class="text-3xl sm:text-4xl font-black mb-2 italic">CF-PA</h3>
+<p class="text-sm text-white/40 mb-6">Micro-carbon fiber reinforced Nylon for maximum structural strength.</p>
+<div class="flex flex-col gap-2">
+<div class="h-1 bg-background-dark w-full"><div class="h-full bg-primary w-full"></div></div>
+<span class="text-[10px] uppercase font-bold tracking-widest text-primary">Carbon Core</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 md:py-24 max-w-7xl mx-auto px-6 font-mono" id="specs">
+<div class="bg-background-dark border border-border-dark rounded-xl overflow-hidden">
+<div class="bg-surface-dark px-6 py-3 border-b border-border-dark flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="size-3 rounded-full bg-red-500/50"></div>
+<div class="size-3 rounded-full bg-yellow-500/50"></div>
+<div class="size-3 rounded-full bg-green-500/50"></div>
+<span class="ml-4 text-[10px] uppercase tracking-widest text-white/40 font-bold hidden sm:inline">SLICER_V2.0_PRESET.TDS</span>
+<span class="ml-2 text-[10px] uppercase tracking-widest text-white/40 font-bold sm:hidden">PRESET_TDS</span>
+</div>
+<span class="text-[10px] text-primary">READY_FOR_GCODE</span>
+</div>
+<div class="p-6 md:p-8 overflow-x-auto">
+<table class="w-full text-left border-collapse min-w-[600px]">
+<thead>
+<tr class="border-b border-white/5 text-primary text-xs uppercase tracking-widest">
+<th class="pb-4 font-bold">Material Grade</th>
+<th class="pb-4 font-bold">Nozzle Temp</th>
+<th class="pb-4 font-bold">Bed Temp</th>
+<th class="pb-4 font-bold">Tensile Strength</th>
+</tr>
+</thead>
+<tbody class="text-sm divide-y divide-white/5">
+<tr class="hover:bg-primary/5 transition-colors">
+<td class="py-4 font-bold">Pro-PLA (Matte)</td>
+<td class="py-4">195°C - 215°C</td>
+<td class="py-4">60°C</td>
+<td class="py-4 text-primary">52 MPa</td>
+</tr>
+<tr class="hover:bg-primary/5 transition-colors">
+<td class="py-4 font-bold">Industrial PETG</td>
+<td class="py-4">230°C - 250°C</td>
+<td class="py-4">80°C</td>
+<td class="py-4 text-primary">48 MPa</td>
+</tr>
+<tr class="hover:bg-primary/5 transition-colors">
+<td class="py-4 font-bold">Engineered ABS</td>
+<td class="py-4">245°C - 265°C</td>
+<td class="py-4">110°C</td>
+<td class="py-4 text-primary">42 MPa</td>
+</tr>
+<tr class="hover:bg-primary/5 transition-colors">
+<td class="py-4 font-bold">PA-12 Carbon</td>
+<td class="py-4">270°C - 300°C</td>
+<td class="py-4">100°C</td>
+<td class="py-4 text-primary">78 MPa</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="relative py-20 md:py-24 bg-gradient-to-b from-transparent to-eco-green/10 border-t border-eco-green/20" id="eco">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 lg:gap-16 items-center">
+<div class="order-2 md:order-1 relative">
+<div class="absolute -inset-4 border-2 border-eco-green/20 rounded-xl"></div>
+<div class="relative bg-surface-dark/80 p-4 border border-eco-green/30 rounded-lg">
+<img alt="Recycled cardboard spools" class="w-full h-auto grayscale hover:grayscale-0 transition-all duration-500 rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYTXW7bQ7NtVv1S7kPs2k94l_10Tij9GODpSmZ3QBcIqYcIQhhrOGqgcahz060aRbNaBC4H9y-02CLGX2TnobebwL4gr2sRFLO90BoPHLfNAM5KvkGJ1q2Vj7aSeWQWpAn3UEaOjtiVJKVrG3T_vlaTiiP5xCrCXpWkc0IREh3Y6elZqoUj6qUJMtdK7CcM-YSBKbb0wK0KTtmmhRFrlfFxaqps9QDzH2NP_Xnr2VoVVt1pmXj5dIjiuoBNzQFOf9KG2CZXpH-1qI"/>
+</div>
+</div>
+<div class="order-1 md:order-2 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-eco-green/10 border border-eco-green/30 rounded-full text-eco-green">
+<span class="material-symbols-outlined text-[14px]">eco</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Sustainability Initiative</span>
+</div>
+<h2 class="text-4xl sm:text-5xl font-black uppercase italic tracking-tighter">Eco-Thread <br/><span class="text-eco-green">Zero-Waste Spools</span></h2>
+<p class="text-white/60 text-lg leading-relaxed">
+                            Precision engineering shouldn't cost the Earth. Our filaments now ship on 100% recycled, high-density cardboard spools, reducing plastic waste.
+                        </p>
+<ul class="space-y-3 font-mono text-sm text-eco-green/80">
+<li class="flex items-center gap-3"><span class="size-1.5 bg-eco-green rounded-full"></span> 100% Biodegradable Core</li>
+<li class="flex items-center gap-3"><span class="size-1.5 bg-eco-green rounded-full"></span> Soy-based Industrial Inks</li>
+<li class="flex items-center gap-3"><span class="size-1.5 bg-eco-green rounded-full"></span> Zero-Plastic Outer Packaging</li>
+</ul>
+</div>
+</div>
+</section>
+<section class="py-20 md:py-24 overflow-hidden border-y border-white/5" id="community">
+<div class="px-6 mb-12 max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4">
+<div>
+<h2 class="text-3xl font-black uppercase italic tracking-tighter">Print <span class="text-primary">Farm Gallery</span></h2>
+<p class="text-white/40 text-sm mt-2">Latest community uploads from across the globe</p>
+</div>
+<div class="text-[10px] font-mono text-primary animate-pulse">LIVE_STREAMING</div>
+</div>
+<div class="marquee-container relative flex overflow-hidden">
+<div class="marquee-content flex gap-4 md:gap-6">
+<div class="w-[260px] md:w-[300px] h-[350px] md:h-[400px] bg-surface-dark border border-border-dark relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCmKHmsbPutqn5Cnbfmb9rox6AbEF_nc0Jt00kEAhGLyZxGjgCIXzu6EEtGXKZMWQu8L5joV5TU2bdQV89WVRKOWvxp9HX537B9LY0i--wMKH2lgk7PUq200GTIwmvFuJcJjCla_Ihx16KPZEnPTLrLyAXxBxI3yO8uN3qpiRuez7adNv5lNlkBKef5D5yjqKx_FhZQ-qdm9JhFTZWUrtpOP_97KC6U7Y-I3WCOEkdYLrlHnlOOW2_ucABdiHiNvsy-6idbLQShhg"/>
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background-dark to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-[10px] font-bold text-primary">@user_print_01</span>
+</div>
+</div>
+<div class="w-[260px] md:w-[300px] h-[350px] md:h-[400px] bg-surface-dark border border-border-dark relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfU0wVtyZcYSAPkEwVzMlrHu45tI7Cjcyi0uqm2D0lQG16-r3kPReujGHZgweQMxApSGHgk7H7raU3XcaoAmZOlTrJ0fg3mV5UQ7ygO2bggLe93e5mix3fey_23CMbniFs-ZhWPKT9mvLDT875x_HY6XDbjgYm6Kk1r-NtHyMAPAAzrAA88AkbN9Jda-KvvqeDwJUBRa6LsLwfxXHSvz8JEIHz7eqBcgNB4-zcP7yNsiWKeAa6xWy4K_5IZT-eUW7Ixv4ZE8WC7KI"/>
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background-dark to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-[10px] font-bold text-primary">@industrial_lab</span>
+</div>
+</div>
+<div class="w-[260px] md:w-[300px] h-[350px] md:h-[400px] bg-surface-dark border border-border-dark relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByp8EIF8KZnV8OIFZGN2AZHuWknASPjkOr0xM7jsFIIMg2i7_Eg7WgAEu2vKvyPNRx4tRdVSGgxhvjLQWoV6LrvoV1UAIkhSVi0u_J2JENokakliSz-5GFFmooDb4z1ntOHP1PFuC6Ie73ZkIZSy5FdabPyKUFiSOyjED0-N5-OLj-tsX6jO505V_J5bnz7IsGM46nitFysda3vVh2spO1JpZL5GD6JmqtRNxGNNb1r3sQ0-RKJ0LWa13dky_kvOQXYljAURVMmqA"/>
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background-dark to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-[10px] font-bold text-primary">@carbon_master</span>
+</div>
+</div>
+<div class="w-[260px] md:w-[300px] h-[350px] md:h-[400px] bg-surface-dark border border-border-dark relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL3C9V8vSuKpu2zK_sLTQREfGn_YT7zllAtpMQmKB8KOFC7OJJmOp3kFcqXUoid-4j9W0BJAjDlT07w0lDb7vPOLWmYedS9xT7q2UsinUEafOxsbXnkadyD_DC5gohUmT-FfUOoWVVL4BQetrgAjgOcOoaXEDWOOLjYopsyRAM16agy5IHa8N67pG89sNVvguWulTcyWjaUqGaIrnNwWJyGLwtaTm8Oy2L7ehd0x1Pe3D0F0EmNbTHurLx4CW0vx2Y8ItulkiDAME"/>
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background-dark to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-[10px] font-bold text-primary">@additive_factory</span>
+</div>
+</div>
+<div class="w-[260px] md:w-[300px] h-[350px] md:h-[400px] bg-surface-dark border border-border-dark relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRf-94les5kWByFHmpOrBwNbia6s9BgsOvuAcZjrL8TXXYYcL2Z4xp9n9nKoQhV5L3qEh8gVSdBnCfd-Fl27jMpvoZaJTz3VCdePFzamnaRGQhhP6eg5I6__TTvJeiwSAicrUCpqMsHPfd6KWEh6QEUi9NuqbxlL8Y2PZtxD5frwE1XaTutLT5p7JsTCHL7JpLJ2Z2z2vV8nQtvjEqTfxV_-HSU4oI59jYIDkBJFP_69QsE8eTv9b8r-9CEYc77MNKSc7cUBF2ghs"/>
+</div>
+<div class="w-[260px] md:w-[300px] h-[350px] md:h-[400px] bg-surface-dark border border-border-dark relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB33uf-6Ug43lFtSkgS6Zje7O8Zc3qPCW-Ht0YuIrk_cZMxD6920oNotQPDwEBYETBVQZQhvT7qD_zyjkSwtyj0w4DRKmcz-e_P3Z_8K2t_4FIbE11vwzbghgE0wcGTd4l4z66P56azi7h5nCZ7wMYrXtEujdtzc6I8Z5W_GVA3DagcU0-zq_Bm1qPC2p_gqkoMJNkk9-8mwMweqKQzwN2dPe20gLzNl34Uv65JWMDeCSLDV7mbY0H93wYWJM_chqr3qFXNRtjRTWg"/>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 md:py-24 max-w-4xl mx-auto px-6 text-center">
+<h2 class="text-4xl md:text-6xl font-black uppercase italic tracking-tighter mb-8">Ready to <span class="text-primary">Calibrate?</span></h2>
+<div class="flex flex-col sm:flex-row gap-6 justify-center mb-16 md:mb-24">
+<button class="bg-primary text-background-dark px-10 py-5 rounded-lg font-black uppercase tracking-widest text-lg hover:scale-105 transition-all shadow-[0_0_50px_-10px_rgba(13,242,242,0.5)]">
+                        Get Your Sample Pack
+                    </button>
+</div>
+<div class="p-6 md:p-8 bg-surface-dark border border-border-dark rounded-xl max-w-2xl mx-auto">
+<h3 class="text-xl font-bold uppercase italic tracking-tighter mb-2">Join the Print Farm</h3>
+<p class="text-white/40 text-sm mb-6">Exclusive access to new material drops and technical webinars.</p>
+<form class="flex flex-col sm:flex-row gap-2">
+<input class="flex-1 bg-background-dark border-border-dark text-white font-mono text-sm focus:ring-primary focus:border-primary px-4 py-3 rounded-lg" placeholder="OPERATOR@FACILITY.COM" type="email"/>
+<button class="bg-white/10 hover:bg-white/20 text-white font-bold uppercase tracking-widest text-xs px-6 py-3 rounded-lg transition-all border border-white/10">Register</button>
+</form>
+</div>
+</section>
+</main>
+<footer class="w-full border-t border-white/5 bg-background-dark py-12">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3 opacity-50 grayscale hover:grayscale-0 transition-all">
+<svg class="size-5 text-white" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-sm font-bold tracking-tighter uppercase italic">Craft Filament</h2>
+</div>
+<div class="flex flex-wrap justify-center gap-6 md:gap-8 text-xs font-bold uppercase tracking-widest text-white/40">
+<a class="hover:text-primary transition-colors" href="#">Materials</a>
+<a class="hover:text-primary transition-colors" href="#">TDS</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+</div>
+<div class="flex gap-4">
+<a class="size-10 flex items-center justify-center rounded-full bg-surface-dark border border-border-dark text-white/50 hover:text-primary hover:border-primary/50 transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</a>
+</div>
+<p class="text-[10px] text-center md:text-left uppercase tracking-widest text-white/30">© 2024 Craft Filament. Precision is Standard.</p>
+</div>
+</footer>
+</div>
+
+</body></html>

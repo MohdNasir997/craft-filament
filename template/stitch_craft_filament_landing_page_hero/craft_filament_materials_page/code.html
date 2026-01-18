@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Craft Filament Materials and TDS</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0df2f2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#102222",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .industrial-grid {
+            background-image: radial-gradient(circle at 2px 2px, rgba(13, 242, 242, 0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .glow-border:hover {
+            box-shadow: 0 0 15px rgba(13, 242, 242, 0.3);
+            border-color: #0df2f2;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col industrial-grid">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-6 md:px-20 py-4 bg-background-dark/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-12">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-tight">CRAFT FILAMENT</h2>
+</div>
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-white/70 hover:text-primary text-sm font-medium transition-colors" href="#">Materials</a>
+<a class="text-white/70 hover:text-primary text-sm font-medium transition-colors" href="#">TDS</a>
+<a class="text-white/70 hover:text-primary text-sm font-medium transition-colors" href="#">Industrial Solutions</a>
+<a class="text-white/70 hover:text-primary text-sm font-medium transition-colors" href="#">Support</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-6 items-center">
+<label class="hidden md:flex flex-col min-w-40 h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full bg-white/5 border border-white/10">
+<div class="text-primary flex items-center justify-center pl-3">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-transparent focus:ring-0 text-white placeholder:text-white/30 text-sm px-3" placeholder="Search Materials..." value=""/>
+</div>
+</label>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-lg h-10 px-5 bg-primary text-background-dark text-sm font-bold tracking-wider hover:bg-primary/90 transition-all">
+                        SHOP NOW
+                    </button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border border-primary/30" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCHavfdJss9F_Dny6nHuH6k1M3aN7mrRMUt0kljsabpQU5o2TmkITkwK69S5_FdKzcGVwSUxbub2FXn8WUv9gAPoWA13BGETBXQfWfBMH5GlArY-G0imXRtBZiKiocJftdSCXIEGRb1G6uUsTS_46a35JrfloiS9iqAu6u6bdUqz37qif5FMGhhvCVYwiTP_Nv03ArigeC6KG9VVL0IutfYT5-MW4jsZ5Hy1QUWpykZz0RrYktDy1EdsRG0x5WdXP9Z40YaawdHOmU");'></div>
+</div>
+</header>
+<main class="flex-1 py-12 px-6 md:px-20 max-w-[1280px] mx-auto w-full">
+<!-- Hero Section Header -->
+<div class="mb-12 border-l-4 border-primary pl-6">
+<h2 class="text-white text-4xl font-bold leading-tight tracking-tight uppercase">Engineered Performance</h2>
+<p class="text-white/60 text-lg font-normal leading-relaxed mt-2 max-w-2xl">
+                        Industrial-grade consistency for professional 3D printing applications. Tested for dimensional accuracy and mechanical integrity.
+                    </p>
+</div>
+<!-- Material Grid Section -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+<!-- PLA Card -->
+<div class="group flex flex-col bg-white/5 border border-white/10 rounded-xl overflow-hidden glow-border transition-all duration-300">
+<div class="relative h-64 w-full bg-center bg-cover" data-alt="Industrial PLA 3D printing filament spool close up" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1Whdp15xLYKjvI9mvaBU6Eo7uL516_AWVFiVwQCdPI0WSe7UEogdlFB5EW7ARxR1Y_jjTTM15tEf1f9eSR0neU9lvF8hXMeTrMr3_R1P18ZgCEz2QaoYB7Xkobb5GpQOrN6ZfcUhJyuzkLffuauHkZZ7j2DoNsdly5JpvThkke-uOIZIuh4gMoaKcCiZPOv2fPd-qXW59gmOC_ItFcGEUcMV9h-NNzxTHY2RDA3f7D4EEh-5xP2jbaWiOtewC1COHuo3xGzvGTro");'>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary/20 text-primary px-2 py-1 rounded text-xs font-bold border border-primary/30 tracking-widest">PRECISION</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-white text-2xl font-bold">PLA Series</h3>
+<span class="material-symbols-outlined text-primary">precision_manufacturing</span>
+</div>
+<p class="text-white/60 text-sm leading-relaxed mb-6">Optimized for rapid prototyping with ultra-low warping and high geometric detail. Bio-based sustainability.</p>
+<div class="flex gap-4">
+<button class="flex-1 border border-primary text-primary hover:bg-primary hover:text-background-dark text-xs font-bold py-2 rounded transition-colors uppercase tracking-widest">Specs</button>
+<button class="flex-1 bg-white/10 hover:bg-white/20 text-white text-xs font-bold py-2 rounded transition-colors uppercase tracking-widest">Order</button>
+</div>
+</div>
+</div>
+<!-- PETG Card -->
+<div class="group flex flex-col bg-white/5 border border-white/10 rounded-xl overflow-hidden glow-border transition-all duration-300">
+<div class="relative h-64 w-full bg-center bg-cover" data-alt="Tough PETG 3D printing filament spool" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_d6hpW8J7Xr_mybwupp7aKAy_tyzV0nXSYzYvvpBzKUoeTtVDplzSumg8XQUw-HV5JOCa4X2OOA9ijAZgJ9YojwFCvovfVuupi-NpYc43Jt80rX9QrYl7qPoystpwH4AT6UCf-IEGpp2DyEJDh9eib7CY_uKabyla7Uu9O5nHK081ofaj_CR3_uXS5LO9FkINbM4jGU-JnsYDfz385JOoKTCiHEo4nHY99CxzF-wCMhePbLL88VD9q8ZdwUuHkVerzTpXzZTcylQ");'>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary/20 text-primary px-2 py-1 rounded text-xs font-bold border border-primary/30 tracking-widest">DURABLE</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-white text-2xl font-bold">PETG Series</h3>
+<span class="material-symbols-outlined text-primary">shield</span>
+</div>
+<p class="text-white/60 text-sm leading-relaxed mb-6">Combines the ease of PLA with the durability of ABS. Excellent chemical resistance and high toughness.</p>
+<div class="flex gap-4">
+<button class="flex-1 border border-primary text-primary hover:bg-primary hover:text-background-dark text-xs font-bold py-2 rounded transition-colors uppercase tracking-widest">Specs</button>
+<button class="flex-1 bg-white/10 hover:bg-white/20 text-white text-xs font-bold py-2 rounded transition-colors uppercase tracking-widest">Order</button>
+</div>
+</div>
+</div>
+<!-- ASA Card -->
+<div class="group flex flex-col bg-white/5 border border-white/10 rounded-xl overflow-hidden glow-border transition-all duration-300">
+<div class="relative h-64 w-full bg-center bg-cover" data-alt="UV resistant ASA 3D printing filament for outdoor use" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-LuIyL7qYd1wy6Cd_q3WBFm7j41PEFljXzPjV6MZ8Pzt0Km8yMn2b9U31dr3hZ73FCBAEWUzdRZyw2UD6D_QP0ogZ9pxG0AcG8zGWgAFHgYHUJX-CJSdyzoW11dtnszRPBhq-Mxs3v9qxs_WO38myRt5W5wNb642LsiVf4wMQBDF9kuZBZ27-7OHXptpLLCk5naD2RGKmt6iGRO6rj0_PxfQMvgOjPeABqv1ZI1RYwTPO7ZWXoFsT-jSyDUQz6ju0qllqb59nUQc");'>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary/20 text-primary px-2 py-1 rounded text-xs font-bold border border-primary/30 tracking-widest">RESISTANT</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-white text-2xl font-bold">ASA Pro</h3>
+<span class="material-symbols-outlined text-primary">wb_sunny</span>
+</div>
+<p class="text-white/60 text-sm leading-relaxed mb-6">Weather-resistant ASA for outdoor components. UV stable with high mechanical strength and thermal stability.</p>
+<div class="flex gap-4">
+<button class="flex-1 border border-primary text-primary hover:bg-primary hover:text-background-dark text-xs font-bold py-2 rounded transition-colors uppercase tracking-widest">Specs</button>
+<button class="flex-1 bg-white/10 hover:bg-white/20 text-white text-xs font-bold py-2 rounded transition-colors uppercase tracking-widest">Order</button>
+</div>
+</div>
+</div>
+</div>
+<!-- TDS Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4 border-b border-white/10 pb-4">
+<div>
+<h3 class="text-white text-2xl font-bold leading-tight tracking-tight">Technical Data Sheet (TDS)</h3>
+<p class="text-white/50 text-sm mt-1">Comparative performance metrics across standard testing protocols.</p>
+</div>
+<button class="flex items-center gap-2 text-primary hover:text-primary/80 transition-colors text-sm font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                        Export Full PDF Report
+                    </button>
+</div>
+<!-- TDS Table Section -->
+<div class="overflow-x-auto rounded-xl border border-white/10 bg-white/[0.02]">
+<table class="w-full text-left border-collapse min-w-[800px]">
+<thead>
+<tr class="bg-white/5">
+<th class="p-4 text-xs font-bold text-white/40 uppercase tracking-widest border-b border-white/10">Property</th>
+<th class="p-4 text-xs font-bold text-white/40 uppercase tracking-widest border-b border-white/10">Test Method</th>
+<th class="p-4 text-xs font-bold text-primary uppercase tracking-widest border-b border-white/10">PLA Series</th>
+<th class="p-4 text-xs font-bold text-primary uppercase tracking-widest border-b border-white/10">PETG Series</th>
+<th class="p-4 text-xs font-bold text-primary uppercase tracking-widest border-b border-white/10">ASA Pro</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-white/5">
+<tr class="hover:bg-white/[0.03] transition-colors">
+<td class="p-4 text-sm font-medium text-white">Print Temp. (°C)</td>
+<td class="p-4 text-xs text-white/40 italic">In-house</td>
+<td class="p-4 text-sm font-mono text-primary">190 - 220</td>
+<td class="p-4 text-sm font-mono text-primary">230 - 250</td>
+<td class="p-4 text-sm font-mono text-primary">240 - 260</td>
+</tr>
+<tr class="hover:bg-white/[0.03] transition-colors">
+<td class="p-4 text-sm font-medium text-white">Bed Temp. (°C)</td>
+<td class="p-4 text-xs text-white/40 italic">In-house</td>
+<td class="p-4 text-sm font-mono text-primary">25 - 60</td>
+<td class="p-4 text-sm font-mono text-primary">70 - 90</td>
+<td class="p-4 text-sm font-mono text-primary">90 - 110</td>
+</tr>
+<tr class="hover:bg-white/[0.03] transition-colors">
+<td class="p-4 text-sm font-medium text-white">Tensile Strength (MPa)</td>
+<td class="p-4 text-xs text-white/40 italic">ISO 527</td>
+<td class="p-4 text-sm font-mono text-primary">50 ± 2</td>
+<td class="p-4 text-sm font-mono text-primary">45 ± 3</td>
+<td class="p-4 text-sm font-mono text-primary">40 ± 2</td>
+</tr>
+<tr class="hover:bg-white/[0.03] transition-colors">
+<td class="p-4 text-sm font-medium text-white">Impact Resistance (kJ/m²)</td>
+<td class="p-4 text-xs text-white/40 italic">ISO 179</td>
+<td class="p-4 text-sm font-mono text-primary">3.2</td>
+<td class="p-4 text-sm font-mono text-primary">8.5</td>
+<td class="p-4 text-sm font-mono text-primary">12.0</td>
+</tr>
+<tr class="hover:bg-white/[0.03] transition-colors">
+<td class="p-4 text-sm font-medium text-white">Heat Deflection (°C)</td>
+<td class="p-4 text-xs text-white/40 italic">ISO 75 (0.45 MPa)</td>
+<td class="p-4 text-sm font-mono text-primary">55</td>
+<td class="p-4 text-sm font-mono text-primary">70</td>
+<td class="p-4 text-sm font-mono text-primary">98</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Footer CTA Section -->
+<div class="mt-16 bg-gradient-to-r from-primary/10 to-transparent border border-primary/20 rounded-xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="text-center md:text-left">
+<h4 class="text-white text-xl font-bold">Custom Material Profiles</h4>
+<p class="text-white/60 text-sm mt-1">Need specific parameters for your enterprise machine? We provide custom slicer profiles.</p>
+</div>
+<button class="whitespace-nowrap bg-primary text-background-dark px-8 py-3 rounded-lg font-bold hover:scale-105 transition-transform active:scale-95">
+                        REQUEST PROFILE
+                    </button>
+</div>
+</main>
+<!-- Bottom Navigation / Footer Placeholder -->
+<footer class="border-t border-white/10 px-6 md:px-20 py-10 mt-10">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2 text-white/40 text-sm">
+<span class="material-symbols-outlined text-[16px]">copyright</span>
+                        2024 Craft Filament Labs. All rights reserved.
+                    </div>
+<div class="flex gap-8 text-white/40 text-sm uppercase tracking-widest font-bold">
+<a class="hover:text-primary transition-colors" href="#">Safety (MSDS)</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

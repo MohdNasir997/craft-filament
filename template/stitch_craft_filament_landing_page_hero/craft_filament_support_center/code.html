@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Craft Filament Support Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0df2f2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#102222",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .shadcn-input:focus {
+            box-shadow: 0 0 0 2px rgba(13, 242, 242, 0.2);
+            border-color: #0df2f2;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 lg:px-40 py-3">
+<div class="max-w-[1200px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-primary">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight">Craft Filament</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-sm font-medium" href="#">Products</a>
+<a class="text-primary text-sm font-medium border-b-2 border-primary" href="#">Support</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-sm font-medium" href="#">Community</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-sm font-medium" href="#">Downloads</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">search</span>
+<input class="w-64 bg-slate-100 dark:bg-slate-900 border-none rounded-lg pl-10 pr-4 py-2 text-sm focus:ring-1 focus:ring-primary outline-none" placeholder="Search documentation..."/>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-background-dark px-4 py-2 rounded-lg text-sm font-bold transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">person</span>
+                    Account
+                </button>
+</div>
+</div>
+</header>
+<main class="max-w-[1000px] mx-auto px-4 py-12">
+<!-- Headline Section -->
+<section class="text-center mb-16">
+<div class="inline-block px-3 py-1 mb-4 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-mono uppercase tracking-widest">
+                Support Portal
+            </div>
+<h1 class="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
+                Technical Support &amp; Troubleshooting
+            </h1>
+<p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+                Need help with your 3D printing project? Our technical team is ready to assist you with everything from hardware issues to slicer settings.
+            </p>
+</section>
+<!-- Quick Help Cards -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-20">
+<div class="group relative flex flex-col gap-4 p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 hover:border-primary/50 transition-all cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div>
+<h3 class="text-slate-900 dark:text-white font-bold text-lg">Order Tracking</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Check the real-time status of your filament delivery.</p>
+</div>
+<div class="mt-auto pt-4 flex items-center text-primary text-sm font-medium">
+                    View Status <span class="material-symbols-outlined text-sm ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+<div class="group relative flex flex-col gap-4 p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 hover:border-primary/50 transition-all cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">print</span>
+</div>
+<div>
+<h3 class="text-slate-900 dark:text-white font-bold text-lg">Print Profiles</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Download verified slicer settings for all Craft materials.</p>
+</div>
+<div class="mt-auto pt-4 flex items-center text-primary text-sm font-medium">
+                    Get Settings <span class="material-symbols-outlined text-sm ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+<div class="group relative flex flex-col gap-4 p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 hover:border-primary/50 transition-all cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<h3 class="text-slate-900 dark:text-white font-bold text-lg">Warranty</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Submit a claim for defective spools or hardware issues.</p>
+</div>
+<div class="mt-auto pt-4 flex items-center text-primary text-sm font-medium">
+                    File Claim <span class="material-symbols-outlined text-sm ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</section>
+<!-- Support Form Section -->
+<section class="max-w-[800px] mx-auto mb-20">
+<div class="mb-8">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">Submit a Support Ticket</h2>
+<p class="text-slate-500 dark:text-slate-400 mt-2">Expect a response from our engineering team within 24 hours.</p>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400" for="name">Full Name</label>
+<input class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg px-4 py-3 text-slate-900 dark:text-white shadcn-input transition-all outline-none" id="name" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400" for="email">Email Address</label>
+<input class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg px-4 py-3 text-slate-900 dark:text-white shadcn-input transition-all outline-none" id="email" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400" for="filament">Filament Type</label>
+<select class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg px-4 py-3 text-slate-900 dark:text-white shadcn-input transition-all outline-none appearance-none" id="filament">
+<option value="pla">Craft PLA Pro</option>
+<option value="petg">Craft PETG Industrial</option>
+<option value="abs">Craft ABS+ </option>
+<option value="tpu">Craft TPU Flexible</option>
+<option value="nylon">Craft Carbon Fiber Nylon</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400" for="printer">Printer Model</label>
+<input class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg px-4 py-3 text-slate-900 dark:text-white shadcn-input transition-all outline-none" id="printer" placeholder="e.g. Voron 2.4 / Bambu X1C" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400" for="issue">Issue Description</label>
+<textarea class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg px-4 py-3 text-slate-900 dark:text-white shadcn-input transition-all outline-none resize-none" id="issue" placeholder="Describe the problem in detail. Include temperature, speed, and cooling settings if applicable..." rows="5"></textarea>
+</div>
+<button class="w-full bg-primary hover:brightness-110 text-background-dark font-bold py-4 rounded-lg transition-all shadow-[0_0_20px_rgba(13,242,242,0.15)] active:scale-[0.99]" type="submit">
+                    Submit Engineering Ticket
+                </button>
+</form>
+</section>
+<!-- FAQ Accordion Section -->
+<section class="max-w-[800px] mx-auto pb-24">
+<div class="mb-8">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">Knowledge Base &amp; FAQ</h2>
+<p class="text-slate-500 dark:text-slate-400 mt-2">Quick solutions to common 3D printing challenges.</p>
+</div>
+<div class="space-y-3">
+<div class="border border-slate-200 dark:border-slate-800 rounded-xl bg-white dark:bg-slate-900/30 overflow-hidden">
+<button class="w-full flex items-center justify-between p-5 text-left hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<span class="font-semibold">How do I prevent PETG from stringing?</span>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</button>
+</div>
+<div class="border border-slate-200 dark:border-slate-800 rounded-xl bg-white dark:bg-slate-900/30 overflow-hidden">
+<button class="w-full flex items-center justify-between p-5 text-left hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<span class="font-semibold text-primary">Troubleshooting: First layer bed adhesion</span>
+<span class="material-symbols-outlined text-primary rotate-180">expand_more</span>
+</button>
+<div class="p-5 pt-0 text-slate-600 dark:text-slate-400 text-sm leading-relaxed border-t border-slate-200 dark:border-slate-800 mt-2">
+                        For Craft Filament materials, we recommend a clean PEI or glass bed. PLA should be printed at 60°C bed temp, while PETG benefits from 70-80°C. If adhesion persists, check your Z-offset and ensure the nozzle is clean of any burnt residue.
+                    </div>
+</div>
+<div class="border border-slate-200 dark:border-slate-800 rounded-xl bg-white dark:bg-slate-900/30 overflow-hidden">
+<button class="w-full flex items-center justify-between p-5 text-left hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<span class="font-semibold">Recommended drying times for Nylon CF?</span>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</button>
+</div>
+<div class="border border-slate-200 dark:border-slate-800 rounded-xl bg-white dark:bg-slate-900/30 overflow-hidden">
+<button class="w-full flex items-center justify-between p-5 text-left hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<span class="font-semibold">What is the standard shipping time for EU orders?</span>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-slate-200 dark:border-slate-800 py-12 bg-white dark:bg-slate-950">
+<div class="max-w-[1000px] mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2 text-slate-400">
+<div class="size-4">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<span class="text-sm font-bold tracking-tight">Craft Filament © 2024</span>
+</div>
+<div class="flex gap-8 text-sm text-slate-500 dark:text-slate-400">
+<a class="hover:text-primary transition-colors" href="#">Documentation</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="flex gap-4">
+<a class="p-2 rounded-lg bg-slate-100 dark:bg-slate-900 text-slate-500 hover:text-primary transition-all" href="#">
+<svg class="size-5" fill="currentColor" viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+</a>
+<a class="p-2 rounded-lg bg-slate-100 dark:bg-slate-900 text-slate-500 hover:text-primary transition-all" href="#">
+<svg class="size-5" fill="currentColor" viewbox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+</body></html>
