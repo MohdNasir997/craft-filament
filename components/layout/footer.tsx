@@ -3,7 +3,7 @@ import { Share } from "lucide-react";
 
 const footerLinks = [
   { label: "Materials", href: "/materials" },
-  { label: "TDS", href: "/tds" },
+  { label: "TDS", href: "/#tds" },
   { label: "Privacy", href: "/privacy" },
 ];
 

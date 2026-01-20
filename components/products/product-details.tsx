@@ -54,7 +54,7 @@ export default function ProductDetails({ product }: ProductDetailsProps) {
         <div className="flex items-center gap-2 mt-2">
           <StarRating rating={Math.round(product.rating)} />
           <span className="text-sm text-slate-400 font-medium">
-            {product.rating.toFixed(1)} ({product.reviews} Field Reports)
+            {product.rating.toFixed(1)} ({product.reviews} Reviews)
           </span>
         </div>
       </div>

@@ -9,7 +9,6 @@ import { Button } from "@/components/ui/button";
 const navLinks = [
   { label: "Materials", href: "/materials" },
   { label: "About Us", href: "/about" },
-  { label: "Technical Specs", href: "/#specs" },
   { label: "Eco-Thread", href: "/#eco" },
   { label: "Community", href: "/community" },
 ];
@@ -56,9 +55,11 @@ export default function Navbar() {
           </nav>
 
           <div className="flex items-center gap-4">
-            <Button className="hidden sm:flex bg-primary text-background-dark px-6 py-2 rounded-lg font-bold text-sm tracking-wide uppercase hover:brightness-110 transition-all items-center gap-2">
+            <Button asChild  className="hidden sm:flex bg-primary text-background-dark px-6 py-2 rounded-lg font-bold text-sm tracking-wide uppercase hover:brightness-110 transition-all items-center gap-2">
+              <Link href={'/materials'}>
               <ShoppingCart className="w-4 h-4" />
               Shop
+              </Link>
             </Button>
 
             {/* Mobile Menu Button */}
@@ -96,16 +97,16 @@ export default function Navbar() {
             >
               <div className="p-6">
                 {/* Close Button */}
-                <button
-                  className="absolute top-6 right-6 p-2 text-white hover:text-primary transition-colors"
+                <Button
+                  className="absolute top-20 right-8 p-2 text-white hover:text-primary transition-colors"
                   aria-label="Close navigation menu"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   <X className="text-3xl" />
-                </button>
+                </Button>
 
                 {/* Mobile Navigation Links */}
-                <nav className="flex flex-col gap-2">
+                <nav className="flex flex-col gap-2 mt-16 justify-center">
                   {navLinks.map((link) => (
                     <Link
                       key={link.href}
@@ -120,9 +121,11 @@ export default function Navbar() {
 
                 {/* Mobile Shop Button */}
                 <div className="mt-8">
-                  <Button className="w-full bg-primary text-background-dark px-6 py-3 rounded-lg font-bold text-sm tracking-wide uppercase hover:brightness-110 transition-all items-center justify-center gap-2">
+                  <Button asChild className="w-full bg-primary text-background-dark px-6 py-3 rounded-lg font-bold text-sm tracking-wide uppercase hover:brightness-110 transition-all items-center justify-center gap-2">
+                    <Link href={'/materials'}>
                     <ShoppingCart className="w-4 h-4" />
                     Shop
+                    </Link>
                   </Button>
                 </div>
               </div>

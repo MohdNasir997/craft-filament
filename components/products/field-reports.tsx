@@ -33,7 +33,7 @@ export default function FieldReports({ reports, visualDocs, aggregateScore, tota
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12">
         <div>
           <h2 className="text-4xl font-black uppercase tracking-tighter text-white mb-4">
-            Community Field Reports
+            Community Members Reviews
           </h2>
           <div className="flex items-center gap-6">
             <div className="flex flex-col">
@@ -58,7 +58,7 @@ export default function FieldReports({ reports, visualDocs, aggregateScore, tota
           className="px-8 py-4 border-2 border-primary text-primary font-bold tracking-widest uppercase hover:bg-primary/10 transition-all flex items-center gap-2 neon-border"
         >
           <Upload className="text-lg" />
-          Upload Your Field Report
+          Upload Your Review
         </motion.button>
       </div>
 
@@ -108,7 +108,7 @@ export default function FieldReports({ reports, visualDocs, aggregateScore, tota
           whileTap={{ scale: 0.95 }}
           className="text-xs font-bold uppercase tracking-[0.3em] text-primary hover:text-white transition-colors border-b border-primary/20 pb-1"
         >
-          Load More Archived Reports
+          Load More Archived Reviews
         </motion.button>
       </div>
     </section>
